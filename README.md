@@ -64,34 +64,7 @@ Pastikan perangkat Anda telah memasang perangkat lunak berikut sebelum menjalank
 
 ---
 
-## 4. Variabel Lingkungan (*Environment Variables*)
-
-Jangan pernah memasukkan kunci rahasia ke dalam repositori. Salin berkas `.env.example` menjadi `.env` di direktori *backend* dan isi nilai sesuai proyek Anda:
-
-```env
-# Gemini API (Google AI Studio)
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_PRIMARY_MODEL=gemini-3.8-flash
-GEMINI_FALLBACK_MODEL=gemini-3.8-flash-lite
-
-# Firebase Admin SDK (Service Account)
-FIREBASE_PROJECT_ID=your_firebase_project_id
-FIREBASE_CLIENT_EMAIL=your_service_account_email
-FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
-
-# Keamanan & CORS
-ALLOWED_ORIGIN=http://localhost:8080
-
-# Telegram Bot API (Opsional / P1 - Kanal Demo Tim)
-TELEGRAM_BOT_TOKEN=your_telegram_bot_token
-TELEGRAM_DEMO_CHAT_ID=your_demo_channel_chat_id
-```
-
-Untuk konfigurasi klien Flutter Web, pastikan konfigurasi Firebase publik (`firebase_options.dart`) telah terhubung ke proyek Firebase Anda dan URL *backend* diarahkan melalui `--dart-define=API_BASE_URL=http://localhost:3000`.
-
----
-
-## 5. Memulai (*Getting Started*)
+## 4. Memulai (*Getting Started*)
 
 Ikuti langkah berikut untuk menjalankan **Rintisin** secara lokal:
 
@@ -138,7 +111,7 @@ flutter test
 
 ---
 
-## 6. Contoh Penggunaan (*Usage Example*)
+## 5. Contoh Penggunaan (*Usage Example*)
 
 Saat aplikasi dibuka, sistem akan otomatis membuat *sandbox* **"Kedai Senja"** dengan data sintetis 60 hari. Anda dapat langsung mencoba tiga skenario utama:
 
@@ -159,7 +132,7 @@ Saat aplikasi dibuka, sistem akan otomatis membuat *sandbox* **"Kedai Senja"** d
 
 ---
 
-## 7. Kredensial Demo (*Demo Credentials*)
+## 6. Kredensial Demo (*Demo Credentials*)
 
 **Tidak perlu akun. *Sandbox* pribadi dibuat otomatis.**
 
@@ -167,18 +140,3 @@ Aplikasi menggunakan *Firebase Anonymous Authentication* di latar belakang sehin
 
 ---
 
-## 8. Lisensi & Ucapan Terima Kasih (*License & Acknowledgments*)
-
-### Lisensi
-
-Proyek ini dilisensikan di bawah [MIT License](LICENSE).
-
-### Atribusi & Sumber Data
-
-- **Data Cuaca:** Menggunakan [Open-Meteo API](https://open-meteo.com/) yang dilisensikan di bawah [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Data Studi Kasus:** Seluruh data "Kedai Senja" (penjualan, stok, resep, dan *supplier*) adalah **100% data sintetis** yang dibuat khusus untuk keperluan simulasi dan kompetisi.
-- **Referensi Makro:** Data latar belakang sektor F&B merujuk pada publikasi resmi Badan Pusat Statistik (BPS 2023–2024) dan kebijakan sertifikasi halal BPJPH.
-
-### Deklarasi Penggunaan AI
-
-Sesuai ketentuan *Guidebook* Tech League 2026, alat bantu AI digunakan secara terbatas untuk *brainstorming*, peninjauan rancangan, *debugging*, *refactoring*, dan perapian dokumentasi. Seluruh keputusan arsitektur dan logika inti ditulis serta ditinjau oleh anggota tim. Rincian lengkap penggunaan AI terdokumentasi pada berkas [`docs/AI_USAGE.md`](docs/AI_USAGE.md).
